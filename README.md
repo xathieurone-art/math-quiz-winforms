@@ -1,0 +1,6 @@
+"# Math Quiz Application" 
+"## How it Works" 
+"* **Randomization:** The app uses a \`Random\` object to generate numbers for addition, subtraction, multiplication, and division." 
+"* **The Timer:** A \`Timer\` control counts down from 60 seconds. If it hits zero, the quiz ends automatically." 
+"* **Validation:** The \`CheckTheAnswer()\` method compares the user's input in the NumericUpDown boxes to the calculated totals." 
+"* **Feedback:** Correct answers turn the input box Green immediately via the \`ValueChanged\` event." 
